@@ -1,8 +1,8 @@
 # Written by tinhthanh/shipyard's scripts/homebrew-cask.py for each release
 # (fork-release.yml); edits here are overwritten by the next one.
 cask "vetgo-app" do
-  version "0.3.31-fork.18"
-  sha256 "0ca313c8782aa0fe60e1cf3bb0554323b09b5427b818c7893dc5cf60f241965f"
+  version "0.3.31-fork.19"
+  sha256 "3ec45f7df09ac936369f2e67a779f85df6aac333b3303e29b355c960c0cb0e5b"
 
   url "https://github.com/tinhthanh/shipyard/releases/download/v#{version}/Vetgo-macos-universal.zip"
   name "Vetgo"
